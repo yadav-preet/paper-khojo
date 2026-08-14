@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+/* Header Banner */
+.contact-bg {
+    width: 100%;
+    height: 20vh;
+    
+    /* Transparent colors (RGBA) + Sahi Image Name (No extra space) */
+    background: linear-gradient(to right, rgba(242, 140, 92, 0.6), rgba(129, 187, 238, 0.6)), url('contact_bg.jpg');
+    
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    text-align: center;
+    padding-bottom: 10px;
+
+}
+
+.contact-bg p {
+    color: #FF5E14;
+    font-size: 14px;
+    margin: 0 30px;
+    opacity: 0.8;
+}
+
+/* Contact Main Container */
+.contact-body {
+    width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* 3 Cards Grid Alignment */
+.contact-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+}
+
+.contact-info div {
+    margin: 20px 0;
+    text-align: center;
+    padding: 20px 10px;
+    margin: 0 10px;
+    background: linear-gradient(to right,#f28c5c,#9cc7ed);
+}
+
+.contact-info div span {
+    display: block;
+    margin-top: 5px;
+}
+
+.contact-info div span i{
+    font-size: 30px;
+    padding-bottom: 15px;
+    color: #0F4C81;
+}
+
+.contact-info div span:nth-child(2) {
+    font-weight: 600;
+    font-size: 18px;
+}
+.contact-form{
+    width: 1200px;
+    padding: 20px;
+    margin: 30px auto;
+    margin-bottom: 30px;
+    background: #bbceec;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.contact-form h2{
+    font-size: 22px;
+    opacity: 0.8;
+    margin: 20px 0;
+}
+form{
+    padding-bottom: 20px 0;
+}
+.form-input{
+    width: 100%;
+    border: 1.5px solid #c7c7c7;
+    border-radius: 5px;
+    padding: 12px;
+    margin: 12px 0;
+    outline: 0;
+    font-size: 17px;
+}
+form div{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 14px;
+}
+
+.send-btn{
+    font-size: 18px;
+    text-transform: uppercase;
+    background: #0F4C81;
+    padding: 12px;
+    border-radius: 5px;
+    outline: 0;
+    border: 0;
+    color: #fff;
+}
+.map{
+    width:80%;
+    margin-left: 60px;
+}
+.map iframe{
+    width:100%;
+    border-radius: 5px;
+}
+.contact-footer{
+    background: #0F4C81;
+    color: #fff;
+    display: grid;
+    place-items: center;
+    width: 100%;
+    padding: 40px 0;
+}
+
+h3{
+    font-size: 24px;
+    margin:20px auto;
+} 
+
+.social-links a{
+    text-decoration: none;
+    color:#fff;
+}
+
+.social-links a i{
+    padding: 12px;
+    font-size: 20px;
+    border: 1px solid white;
+    background: transparent;
+    border-radius: 50%;
+    margin: 0 4px;
+
+}
+/* Base heading styles */
+.contact-bg h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 0;
+
+}
+/*........For mobile screen........*/
+@media only screen and (max-width: 600px) {
+    .contact-body{
+    width: 100%;
+}
+
+.contact-info {
+    display: block;
+}
+
+.contact-info div {
+    margin-bottom: 10px;
+}
+
+.contact-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.map {
+    width: 100%;
+    margin: 0 auto;
+}
+}
+/*........For Tablet screen........*/
+@media only screen and (max-width: 992px) and (min-width:728px){
+    .contact-body{
+    width: 100%;
+}
+
+.contact-info {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+.contact-info div {
+    margin-bottom: 10px;
+}
+
+.contact-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.map {
+    width: 100%;
+    margin: 0 auto;
+}
+}
